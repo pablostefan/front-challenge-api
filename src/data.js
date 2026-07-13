@@ -8,14 +8,4 @@ const categories = [
   { id: 7, parentId: 999, name: "Orfao" }
 ];
 
-const categoriesInvalid = [
-  { id: 10, name: "Sem parentId" },
-  { id: null, parentId: 1, name: "" },
-  { parentId: null, name: "Sem id" },
-  { id: 11, parentId: "abc", name: "parentId invalido" }
-];
-
-module.exports = {
-  categories,
-  categoriesInvalid
-};
+module.exports = { categories };
