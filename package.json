@@ -1,0 +1,17 @@
+{
+  "name": "front-challenge-api",
+  "version": "1.0.0",
+  "description": "API para desafio front-end com cenarios de dados",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
