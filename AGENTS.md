@@ -1,0 +1,11 @@
+# Front Challenge API
+
+API para desafio técnico de front-end. Vale para Claude Code, Codex e Antigravity.
+
+## Módulos
+- Todo plano ou especificação diz, antes do código, quais módulos muda, que decisão cada módulo novo esconde e que dependência nova cria.
+- Antes de criar módulo ou funcionalidade, diga em uma linha que decisão ele esconde dos outros. Organize por funcionalidade: o que muda junto fica junto.
+- Um módulo usa outro só pela entrada pública, sem ciclo. Entre partes distantes (pacote, serviço, sistema externo), use contrato. Não abstraia o que quase nunca muda.
+
+## Comandos
+- Rodar: `npm run dev`
